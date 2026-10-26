@@ -22,6 +22,10 @@ The multiplayer commands (`StartNetGame`, `HostNetGame`, `JoinNetGame`, `StopNet
 
 Textures with flag 8 get a chain of mip maps and are sampled with trilinear filtering, which blends between two levels. The levels are made by averaging 2 by 2 texels, so masked (flag 4) and alpha textures average their alpha as well, which is also what the original did and makes their edges soft from afar. The levels of a texture that is drawn on (`TextureBuffer`) are made again before the texture is next used in a scene. The levels that are stored in a block compressed DDS file are used instead of made ones. A texture with frames (`LoadAnimTexture`, `CreateTexture` with frames) is one sheet, so its smallest levels blend the frames that are next to each other. There is no anisotropic filtering.
 
+## Depth buffer
+
+The depth buffer is reversed and a 32-bit float: the near plane of `CameraRange` is written as 1 and the far plane as 0, and the closer surface wins. Blitz3D used a 16 or 24-bit buffer that is 0 at the near plane, which spends most of its precision close to the camera and makes far surfaces flicker through each other (z-fighting). With the reversed float buffer the precision is almost even over the whole range, so distant surfaces that are close together stay apart without having to push `near` out. This changes nothing a program can see except that z-fighting is much rarer. The depth is still not linear in the buffer itself (it is `near / distance` for a perspective camera, and linear for `CameraProjMode 2`), but the buffer is never read back by a program: `ProjectedZ` is the distance in front of the camera, and `Graphics3D`'s depth argument is not used.
+
 ## Stop
 
 `Stop` is a breakpoint for a debugger. In a debug build (`-d`) it is a breakpoint instruction (`llvm.debugtrap`), which stops in an attached debugger and ends the program with a signal when there is none. In any other build it does nothing.
@@ -44,3 +48,7 @@ Folders end with a separator, except for the ones of Windows, which are as the s
 ## Colors
 
 The 3D commands that take a color (`EntityColor`, `BrushColor`, `VertexColor`, `LightColor`, `AmbientLight`, `CameraClsColor`, `CameraFogColor`, `BSPAmbientLight` and the color of `LightMesh`) take floats from 0 to 255, so programs that pass whole numbers work as before. Vertex colors are stored as 16-bit floats (also on the GPU) and not as one byte per part, so `VertexColor` followed by `VertexRed`, `VertexGreen`, `VertexBlue` and `VertexAlpha` returns what was set (limited to 0 to 255, and 0 to 1 for alpha) to within about 0.1 of the 0 to 255 scale and `LightMesh` adds light without rounding the colors in between. The 2D commands (`Color`, `ClsColor`, `GetColor` and `ColorRed`, `ColorGreen`, `ColorBlue`) work on pixels and stay whole numbers.
+
+## Sound resampling
+
+The original played sounds through FMOD, which brings them to the rate of the sound device with linear interpolation. That leaves mirror images of the sound above its own bandwidth, which makes sounds with a low rate (11025 Hz files like the rain of Stranded II) bright and crisp, and takes a little off the top of the rest. SDL_mixer resamples cleanly, so the same files sound duller. Set the environment variable `BLITZ_AUDIO_CLASSIC` (to anything) before the program starts to do what the original did. Pitch and looping are the same either way.
