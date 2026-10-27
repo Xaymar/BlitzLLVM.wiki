@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Text Areas](BlitzPlus-Text-Areas)
 
+## Command Syntax
+
 ```blitzbasic
-TextFieldText textfield%  ; returns String
+TextFieldText:String textfield:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `textfield` | Int | required | Handle of a text field. |
+| `textfield` | Int32 | required | Handle of a text field. |
 
 **Returns:** The text in the field, even for a password field.
 
-## Related commands
+## Related Commands
 
 * [AddTextAreaText](AddTextAreaText)
 * [FormatTextAreaText](FormatTextAreaText)

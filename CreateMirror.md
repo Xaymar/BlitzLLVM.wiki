@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-CreateMirror parent%=0  ; returns Int
+CreateMirror:Int32 parent:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Creates a mirror entity: an endless horizontal floor that is invisible but flips everything above it to the other side, which is how a polished, reflecting floor was drawn in the original. Position it with [PositionEntity](PositionEntity) to set its height.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `parent` | Int | `0` | Entity the mirror follows, or 0 for none. Defaults to 0. |
+| `parent` | Int32 | `0` | Entity the mirror follows, or 0 for none. Defaults to 0. |
 
 **Returns:** The handle of the mirror.
 
-## Related commands
+## Related Commands
 
 * [CreateCone](CreateCone)
 * [CreateCube](CreateCube)

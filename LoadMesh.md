@@ -6,9 +6,13 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-LoadMesh file$, parent%=0  ; returns Int
+LoadMesh:Int32 file:String, parent:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
@@ -16,18 +20,20 @@ Loads a model from a file as one mesh entity. Any hierarchy and animation in the
 
 Use [LoadAnimMesh](LoadAnimMesh) when the model has bones or parts that need to move on their own.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `file` | String | required | Path of the model file. |
-| `parent` | Int | `0` | Entity the mesh follows, or 0 for none. Defaults to 0. |
-
-**Returns:** The handle of the mesh, or 0 if the file could not be loaded.
-
 **Differences and known gaps:**
 
 * Only `.b3d` and `.3ds` files can be loaded. `.x` files are not read, so the result is 0. The 3D Studio loader is described in [3D Studio models](3D-Studio-Models).
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `file` | String | required | Path of the model file. |
+| `parent` | Int32 | `0` | Entity the mesh follows, or 0 for none. Defaults to 0. |
+
+**Returns:** The handle of the mesh, or 0 if the file could not be loaded.
+
+## Related Commands
 
 * [AddMesh](AddMesh)
 * [CopyMesh](CopyMesh)

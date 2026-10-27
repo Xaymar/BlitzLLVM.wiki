@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Display](BlitzBasic-Display)
 
+## Command Syntax
+
 ```blitzbasic
-GfxModeWidth mode%  ; returns Int
+GfxModeWidth:Int32 mode:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The width in pixels of a display mode.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `mode` | Int | required | The mode number, from 1 to [CountGfxModes](CountGfxModes). |
-
-**Returns:** The width in pixels.
-
 **Differences and known gaps:**
 
 * A mode number that does not exist stops the program with an error message.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `mode` | Int32 | required | The mode number, from 1 to [CountGfxModes](CountGfxModes). |
+
+**Returns:** The width in pixels.
+
+## Related Commands
 
 * [DisplayModeWidth](DisplayModeWidth) 〔BlitzLLVM〕
 * [DisplayWidth](DisplayWidth) 〔BlitzLLVM〕

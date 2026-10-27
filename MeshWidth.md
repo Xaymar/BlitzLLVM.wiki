@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-MeshWidth mesh%  ; returns Float
+MeshWidth:Float32 mesh:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Reads the size of the mesh along X, taken from the vertices. Entity scale does not count, but mesh commands such as [ScaleMesh](ScaleMesh) do. A cube is 2 wide, so `MeshWidth(CreateCube())` is 2.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `mesh` | Int | required | Mesh handle. |
+| `mesh` | Int32 | required | Mesh handle. |
 
 **Returns:** The width of the mesh.
 
-## Related commands
+## Related Commands
 
 * [AddMesh](AddMesh)
 * [CopyMesh](CopyMesh)

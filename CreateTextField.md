@@ -6,15 +6,34 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Text Areas](BlitzPlus-Text-Areas)
 
+## Command Syntax
+
 ```blitzbasic
-CreateTextField x%, y%, width%, height%, group%, style%=0  ; returns Int
+CreateTextField:Int32 x:Int32, y:Int32, width:Int32, height:Int32, group:Int32, style:Int32=0
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 Makes a box for a single line of text. A $401 event is sent for each change and its [EventData](EventData) is the character typed, and Enter sends one with 13. Style 1 shows stars instead of what is typed, for passwords. Read the text with [TextFieldText](TextFieldText) and set it with [SetGadgetText](SetGadgetText).
 
 Text fields use Enter and Escape themselves, so use a button of style 4 or 5 to react to these keys, see [CreateButton](CreateButton).
+
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `x` | Int32 | required | Horizontal position inside the group. |
+| `y` | Int32 | required | Vertical position inside the group. |
+| `width` | Int32 | required | Width of the field. |
+| `height` | Int32 | required | Height of the field. |
+| `group` | Int32 | required | Window, panel, tabber or canvas that holds it. |
+| `style` | Int32 | `0` | 1 for a password field, plus 65536 for not following the group. Defaults to 0. |
+
+**Returns:** A handle for the text field.
+
+## Examples
 
 ```blitzbasic
 Graphics 320, 240, 32, 2
@@ -27,20 +46,11 @@ Repeat
 Until e = $803
 ```
 
+## Media
+
 ![CreateTextField](media/textareas/createtextfield.gif)
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `x` | Int | required | Horizontal position inside the group. |
-| `y` | Int | required | Vertical position inside the group. |
-| `width` | Int | required | Width of the field. |
-| `height` | Int | required | Height of the field. |
-| `group` | Int | required | Window, panel, tabber or canvas that holds it. |
-| `style` | Int | `0` | 1 for a password field, plus 65536 for not following the group. Defaults to 0. |
-
-**Returns:** A handle for the text field.
-
-## Related commands
+## Related Commands
 
 * [AddTextAreaText](AddTextAreaText)
 * [CreateTextArea](CreateTextArea)

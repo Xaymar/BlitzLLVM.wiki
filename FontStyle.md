@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [System](BlitzPlus-System)
 
+## Command Syntax
+
 ```blitzbasic
-FontStyle font%  ; returns Int
+FontStyle:Int32 font:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `font` | Int | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
+| `font` | Int32 | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
 
 **Returns:** The sum of 1 for bold, 2 for italic and 4 for underlined.
 
-## Related commands
+## Related Commands
 
 * [FontAscent](FontAscent)
 * [FontDescent](FontDescent)

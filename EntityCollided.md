@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Collisions](Blitz3D-Collisions)
 
+## Command Syntax
+
 ```blitzbasic
-EntityCollided entity%, type%  ; returns Int
+EntityCollided:Int32 entity:Int32, type:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Finds out whether the entity hit something of a given collision type during the last [UpdateWorld](UpdateWorld), and which one. It is the quick way to ask "am I standing on ground?" without looping over every collision.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `entity` | Int | required | The entity that moved. |
-| `type` | Int | required | Collision type to look for. |
+| `entity` | Int32 | required | The entity that moved. |
+| `type` | Int32 | required | Collision type to look for. |
 
 **Returns:** The first colliding entity of that type, or 0 if there was none.
 
-## Related commands
+## Related Commands
 
 * [CollisionEntity](CollisionEntity)
 * [EntityBox](EntityBox)

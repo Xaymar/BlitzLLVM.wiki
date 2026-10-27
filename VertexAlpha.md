@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Surfaces](Blitz3D-Surfaces)
 
+## Command Syntax
+
 ```blitzbasic
-VertexAlpha surface%, index%  ; returns Float
+VertexAlpha:Float32 surface:Int32, index:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `surface` | Int | required | Surface handle. |
-| `index` | Int | required | Index of the vertex, from 0. |
+| `surface` | Int32 | required | Surface handle. |
+| `index` | Int32 | required | Index of the vertex, from 0. |
 
 **Returns:** The alpha of the vertex color, 0 for invisible to 1 for solid.
 
-## Related commands
+## Related Commands
 
 * [VertexBlue](VertexBlue)
 * [VertexColor](VertexColor)

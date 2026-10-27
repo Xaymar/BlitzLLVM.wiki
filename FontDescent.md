@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [System](BlitzPlus-System)
 
+## Command Syntax
+
 ```blitzbasic
-FontDescent font%  ; returns Int
+FontDescent:Int32 font:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `font` | Int | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
+| `font` | Int32 | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
 
 **Returns:** How many pixels the font reaches below the baseline.
 
-## Related commands
+## Related Commands
 
 * [FontAscent](FontAscent)
 * [FontName](FontName)

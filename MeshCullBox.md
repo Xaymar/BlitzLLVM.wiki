@@ -6,29 +6,35 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-MeshCullBox mesh%, x#, y#, z#, width#, height#, depth#
+MeshCullBox mesh:Int32, x:Float32, y:Float32, z:Float32, width:Float32, height:Float32, depth:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Sets the box that decides whether a mesh is in view. By default the box is taken from the mesh vertices when it is made; for a model that animates it may be too small and the mesh disappears at the edge of the screen although parts of it are still visible. Make the box big enough for every pose. The box is given in the space of the mesh: `x`, `y` and `z` is the corner with the smallest coordinates.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `mesh` | Int | required | Mesh handle. |
-| `x` | Float | required | X of the box corner. |
-| `y` | Float | required | Y of the box corner. |
-| `z` | Float | required | Z of the box corner. |
-| `width` | Float | required | Size of the box along X. |
-| `height` | Float | required | Size of the box along Y. |
-| `depth` | Float | required | Size of the box along Z. |
-
 **Differences and known gaps:**
 
 * The box only affects [EntityInView](EntityInView). The renderer does not cull meshes against the camera, so the box has no influence on what is drawn.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `mesh` | Int32 | required | Mesh handle. |
+| `x` | Float32 | required | X of the box corner. |
+| `y` | Float32 | required | Y of the box corner. |
+| `z` | Float32 | required | Z of the box corner. |
+| `width` | Float32 | required | Size of the box along X. |
+| `height` | Float32 | required | Size of the box along Y. |
+| `depth` | Float32 | required | Size of the box along Z. |
+
+## Related Commands
 
 * [AddMesh](AddMesh)
 * [CopyMesh](CopyMesh)

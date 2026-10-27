@@ -6,9 +6,13 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Textures](Blitz3D-Textures)
 
+## Command Syntax
+
 ```blitzbasic
-TextureBuffer texture%, frame%=0  ; returns Int
+TextureBuffer:Int32 texture:Int32, frame:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
@@ -16,14 +20,16 @@ Returns a buffer handle for the texture so that the normal 2D drawing commands c
 
 Remember to set the buffer back to [BackBuffer](BackBuffer) before you render the world or flip.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `texture` | Int | required | The texture. |
-| `frame` | Int | `0` | Frame of an animated texture. Defaults to 0. |
+| `texture` | Int32 | required | The texture. |
+| `frame` | Int32 | `0` | Frame of an animated texture. Defaults to 0. |
 
 **Returns:** A buffer handle for SetBuffer, SaveBuffer, CopyRect and the pixel commands. Every frame has its own buffer; a frame that the texture does not have gives 0.
 
-## Related commands
+## Related Commands
 
 * [ClearTextureFilters](ClearTextureFilters)
 * [CreateTexture](CreateTexture)

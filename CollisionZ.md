@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Collisions](Blitz3D-Collisions)
 
+## Command Syntax
+
 ```blitzbasic
-CollisionZ entity%, collision_index%  ; returns Float
+CollisionZ:Float32 entity:Int32, collision_index:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `entity` | Int | required | The entity that moved. |
-| `collision_index` | Int | required |  |
+| `entity` | Int32 | required | The entity that moved. |
+| `collision_index` | Int32 | required |  |
 
 **Returns:** The world Z coordinate of the point where the numbered collision touched.
 
-## Related commands
+## Related Commands
 
 * [CollisionEntity](CollisionEntity)
 * [CollisionNX](CollisionNX)

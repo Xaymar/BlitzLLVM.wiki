@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Network](BlitzBasic-Network)
 
+## Command Syntax
+
 ```blitzbasic
-UDPStreamIP udp_stream%  ; returns Int
+UDPStreamIP:Int32 udp_stream:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 _Not documented yet._
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `udp_stream` | Int | required | The stream. |
-
-**Returns:** The address of this computer that the stream receives on.
-
 **Differences and known gaps:**
 
 * It is the first address of this computer that [CountHostIPs](CountHostIPs) finds with an empty name, one that other computers can reach if there is any.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `udp_stream` | Int32 | required | The stream. |
+
+**Returns:** The address of this computer that the stream receives on.
+
+## Related Commands
 
 * [CloseUDPStream](CloseUDPStream)
 * [DottedIP](DottedIP)

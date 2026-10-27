@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Sprites](Blitz3D-Sprites)
 
+## Command Syntax
+
 ```blitzbasic
-ScaleSprite sprite%, x_scale#, y_scale#
+ScaleSprite sprite:Int32, x_scale:Float32, y_scale:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Changes the width and height of a sprite. A sprite starts as 2 by 2 units, so a scale of 1 keeps that size. Unlike [ScaleEntity](ScaleEntity) it is the only way to scale a sprite and it keeps the sprite facing the camera.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `sprite` | Int | required | The sprite. |
-| `x_scale` | Float | required | Width factor. |
-| `y_scale` | Float | required | Height factor. |
+| `sprite` | Int32 | required | The sprite. |
+| `x_scale` | Float32 | required | Width factor. |
+| `y_scale` | Float32 | required | Height factor. |
 
-## Related commands
+## Related Commands
 
 * [CreateSprite](CreateSprite)
 * [HandleSprite](HandleSprite)

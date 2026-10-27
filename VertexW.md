@@ -6,27 +6,33 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Surfaces](Blitz3D-Surfaces)
 
+## Command Syntax
+
 ```blitzbasic
-VertexW surface%, index%, coord_set%=0  ; returns Float
+VertexW:Float32 surface:Int32, index:Int32, coord_set:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `surface` | Int | required | Surface handle. |
-| `index` | Int | required | Index of the vertex, from 0. |
-| `coord_set` | Int | `0` | Set of coordinates, 0 or 1. Defaults to 0. |
-
-**Returns:** The third texture coordinate of the vertex, a value that is reserved for later use and does nothing in rendering.
-
 **Differences and known gaps:**
 
 * The value is not stored: this always returns 1.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `surface` | Int32 | required | Surface handle. |
+| `index` | Int32 | required | Index of the vertex, from 0. |
+| `coord_set` | Int32 | `0` | Set of coordinates, 0 or 1. Defaults to 0. |
+
+**Returns:** The third texture coordinate of the vertex, a value that is reserved for later use and does nothing in rendering.
+
+## Related Commands
 
 * [VertexAlpha](VertexAlpha)
 * [VertexBlue](VertexBlue)

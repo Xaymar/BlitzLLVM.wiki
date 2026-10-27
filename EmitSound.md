@@ -6,9 +6,13 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [3D Sound](Blitz3D-3D-Sound)
 
+## Command Syntax
+
 ```blitzbasic
-EmitSound sound%, entity%  ; returns Int
+EmitSound:Int32 sound:Int32, entity:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
@@ -16,14 +20,16 @@ Plays a sound from an entity, which becomes quieter and more to one side the fur
 
 The example is the one under [CreateListener](CreateListener).
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `sound` | Int | required | A sound handle. |
-| `entity` | Int | required | The entity the sound comes from. |
+| `sound` | Int32 | required | A sound handle. |
+| `entity` | Int32 | required | The entity the sound comes from. |
 
 **Returns:** A channel handle for the playing sound.
 
-## Related commands
+## Related Commands
 
 * [CreateListener](CreateListener)
 

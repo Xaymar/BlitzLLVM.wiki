@@ -6,28 +6,34 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Display](BlitzBasic-Display)
 
+## Command Syntax
+
 ```blitzbasic
-RefreshRateAt display%, width%, height%, index%  ; returns Int
+RefreshRateAt:Int32 display:Int32, width:Int32, height:Int32, index:Int32
 ```
+
+## Description
 
 **〔BlitzLLVM〕** This command does not exist in the original Blitz products. BlitzLLVM adds it.
 
 One of the refresh rates a display supports at a size, counted from the lowest. Rates that are the same after rounding to whole Hz are given once. This is a BlitzLLVM extension: the originals have no way to ask for more than the main display.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `display` | Int | required | The display number, from 1 to [CountDisplays](CountDisplays). |
-| `width` | Int | required | The width in pixels of the size. |
-| `height` | Int | required | The height in pixels of the size. |
-| `index` | Int | required | The rate number, from 1 to [CountRefreshRates](CountRefreshRates). |
-
-**Returns:** The refresh rate in Hz, or 0 if there is no such rate.
-
 **Differences and known gaps:**
 
 * A display number that does not exist gives 0 (an empty text for the name) instead of stopping the program, because a display can be unplugged while the program runs.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `display` | Int32 | required | The display number, from 1 to [CountDisplays](CountDisplays). |
+| `width` | Int32 | required | The width in pixels of the size. |
+| `height` | Int32 | required | The height in pixels of the size. |
+| `index` | Int32 | required | The rate number, from 1 to [CountRefreshRates](CountRefreshRates). |
+
+**Returns:** The refresh rate in Hz, or 0 if there is no such rate.
+
+## Related Commands
 
 * [CountRefreshRates](CountRefreshRates) 〔BlitzLLVM〕
 * [DisplayModeRefreshRate](DisplayModeRefreshRate) 〔BlitzLLVM〕

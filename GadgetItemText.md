@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Gadgets](BlitzPlus-Gadgets)
 
+## Command Syntax
+
 ```blitzbasic
-GadgetItemText gadget%, index%  ; returns String
+GadgetItemText:String gadget:Int32, index:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `gadget` | Int | required | Handle of a list box, combo box or tabber. |
-| `index` | Int | required | Number of the entry, starting at 0. |
+| `gadget` | Int32 | required | Handle of a list box, combo box or tabber. |
+| `index` | Int32 | required | Number of the entry, starting at 0. |
 
 **Returns:** The text of that entry.
 
-## Related commands
+## Related Commands
 
 * [GadgetFont](GadgetFont)
 * [GadgetGroup](GadgetGroup)

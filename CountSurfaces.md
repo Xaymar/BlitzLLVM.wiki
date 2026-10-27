@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Surfaces](Blitz3D-Surfaces)
 
+## Command Syntax
+
 ```blitzbasic
-CountSurfaces mesh%  ; returns Int
+CountSurfaces:Int32 mesh:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `mesh` | Int | required | Mesh handle. |
+| `mesh` | Int32 | required | Mesh handle. |
 
 **Returns:** The number of surfaces in the mesh.
 
-## Related commands
+## Related Commands
 
 * [AddVertex](AddVertex)
 * [ClearSurface](ClearSurface)

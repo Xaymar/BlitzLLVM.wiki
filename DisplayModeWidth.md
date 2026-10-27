@@ -6,26 +6,32 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Display](BlitzBasic-Display)
 
+## Command Syntax
+
 ```blitzbasic
-DisplayModeWidth display%, mode%  ; returns Int
+DisplayModeWidth:Int32 display:Int32, mode:Int32
 ```
+
+## Description
 
 **〔BlitzLLVM〕** This command does not exist in the original Blitz products. BlitzLLVM adds it.
 
 The width in pixels of a mode from the list of a display. This is a BlitzLLVM extension: the originals have no way to ask for more than the main display.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `display` | Int | required | The display number, from 1 to [CountDisplays](CountDisplays). |
-| `mode` | Int | required | The mode number, from 1 to [CountDisplayModes](CountDisplayModes). |
-
-**Returns:** The width, or 0 if the display or mode does not exist.
-
 **Differences and known gaps:**
 
 * A display or mode number that does not exist gives 0 instead of stopping the program, unlike [GfxModeWidth](GfxModeWidth).
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `display` | Int32 | required | The display number, from 1 to [CountDisplays](CountDisplays). |
+| `mode` | Int32 | required | The mode number, from 1 to [CountDisplayModes](CountDisplayModes). |
+
+**Returns:** The width, or 0 if the display or mode does not exist.
+
+## Related Commands
 
 * [DisplayDepth](DisplayDepth) 〔BlitzLLVM〕
 * [DisplayHeight](DisplayHeight) 〔BlitzLLVM〕

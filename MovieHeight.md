@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Movies](BlitzBasic-Movies)
 
+## Command Syntax
+
 ```blitzbasic
-MovieHeight movie%  ; returns Int
+MovieHeight:Int32 movie:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The height of the pictures of a movie in pixels.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `movie` | Int | required | A movie handle from [OpenMovie](OpenMovie). |
-
-**Returns:** The height in pixels.
-
 **Differences and known gaps:**
 
 * Nothing , the same as the original. It is the size of the picture in the file.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `movie` | Int32 | required | A movie handle from [OpenMovie](OpenMovie). |
+
+**Returns:** The height in pixels.
+
+## Related Commands
 
 * [CloseMovie](CloseMovie)
 * [DrawMovie](DrawMovie)

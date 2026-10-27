@@ -6,13 +6,37 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Text Areas](BlitzPlus-Text-Areas)
 
+## Command Syntax
+
 ```blitzbasic
-CreateTextArea x%, y%, width%, height%, group%, style%=0  ; returns Int
+CreateTextArea:Int32 x:Int32, y:Int32, width:Int32, height:Int32, group:Int32, style:Int32=0
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 Makes a box for editing several lines of text, with scroll bars. The user can type, select with the mouse or with Shift and the arrow keys, and use Ctrl+A, C, X and V. Every change sends a $401 event; [TextAreaText](TextAreaText) reads the result. Style 1 turns line wrapping on so text is only scrolled vertically, and 65536 can be added to not follow the group when it is resized.
+
+**Differences and known gaps:**
+
+* Without wrapping, a bar along the bottom appears once a line does not fit. Besides the bar, the cursor keys scroll sideways, and so does the mouse wheel while Shift is held.
+* It is not a rich text control: it holds colors and bold or italic for ranges of text, but no pictures, links or paragraph styles.
+
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `x` | Int32 | required | Horizontal position inside the group. |
+| `y` | Int32 | required | Vertical position inside the group. |
+| `width` | Int32 | required | Width of the text area. |
+| `height` | Int32 | required | Height of the text area. |
+| `group` | Int32 | required | Window, panel, tabber or canvas that holds it. |
+| `style` | Int32 | `0` | 1 for wrapping, plus 65536 for not following the group. Defaults to 0. |
+
+**Returns:** A handle for the text area.
+
+## Examples
 
 ```blitzbasic
 Graphics 320, 240, 32, 2
@@ -25,7 +49,6 @@ Repeat
 Until e = $803
 ```
 
-![CreateTextArea](media/textareas/createtextarea.gif)
 
 The bar along the bottom of a text area that does not wrap:
 
@@ -38,25 +61,13 @@ Repeat
 Until WaitEvent() = $803
 ```
 
+## Media
+
+![CreateTextArea](media/textareas/createtextarea.gif)
+
 ![A text area with a bar](media/textareas/createtextarea_bar.png)
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `x` | Int | required | Horizontal position inside the group. |
-| `y` | Int | required | Vertical position inside the group. |
-| `width` | Int | required | Width of the text area. |
-| `height` | Int | required | Height of the text area. |
-| `group` | Int | required | Window, panel, tabber or canvas that holds it. |
-| `style` | Int | `0` | 1 for wrapping, plus 65536 for not following the group. Defaults to 0. |
-
-**Returns:** A handle for the text area.
-
-**Differences and known gaps:**
-
-* Without wrapping, a bar along the bottom appears once a line does not fit. Besides the bar, the cursor keys scroll sideways, and so does the mouse wheel while Shift is held.
-* It is not a rich text control: it holds colors and bold or italic for ranges of text, but no pictures, links or paragraph styles.
-
-## Related commands
+## Related Commands
 
 * [AddTextAreaText](AddTextAreaText)
 * [CreateTextField](CreateTextField)

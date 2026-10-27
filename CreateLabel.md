@@ -6,9 +6,13 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Gadgets](BlitzPlus-Gadgets)
 
+## Command Syntax
+
 ```blitzbasic
-CreateLabel text$, x%, y%, width%, height%, group%, style%=0  ; returns Int
+CreateLabel:Int32 text:String, x:Int32, y:Int32, width:Int32, height:Int32, group:Int32, style:Int32=0
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
@@ -22,6 +26,26 @@ Makes a piece of text that does not react to the user and sends no events. Long 
 
 Add 65536 to keep it from following when its group is resized.
 
+**Differences and known gaps:**
+
+* Gadgets without a font of their own are drawn with Tahoma at 12 pixels, or a similar font of the system (the built-in bitmap font when there is none). Letters are not as wide as the ones of the Windows interface, so a gadget may need a little more or less room than on Windows.
+
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `text` | String | required | The text to show. |
+| `x` | Int32 | required | Horizontal position inside the group. |
+| `y` | Int32 | required | Vertical position inside the group. |
+| `width` | Int32 | required | Width of the label. |
+| `height` | Int32 | required | Height of the label. |
+| `group` | Int32 | required | Window, panel, tabber or canvas that holds it. |
+| `style` | Int32 | `0` | Frame, see the table. Defaults to 0. |
+
+**Returns:** A handle for the label.
+
+## Examples
+
 ```blitzbasic
 Graphics 320, 240, 32, 2
 win = CreateWindow("Labels", 10, 10, 300, 200, Desktop(), 3)
@@ -33,25 +57,11 @@ Repeat
 Until WaitEvent() = $803
 ```
 
+## Media
+
 ![CreateLabel](media/gadgets/createlabel.png)
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `text` | String | required | The text to show. |
-| `x` | Int | required | Horizontal position inside the group. |
-| `y` | Int | required | Vertical position inside the group. |
-| `width` | Int | required | Width of the label. |
-| `height` | Int | required | Height of the label. |
-| `group` | Int | required | Window, panel, tabber or canvas that holds it. |
-| `style` | Int | `0` | Frame, see the table. Defaults to 0. |
-
-**Returns:** A handle for the label.
-
-**Differences and known gaps:**
-
-* Gadgets without a font of their own are drawn with Tahoma at 12 pixels, or a similar font of the system (the built-in bitmap font when there is none). Letters are not as wide as the ones of the Windows interface, so a gadget may need a little more or less room than on Windows.
-
-## Related commands
+## Related Commands
 
 * [CreateButton](CreateButton)
 * [CreateComboBox](CreateComboBox)

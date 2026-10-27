@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Tree Views](BlitzPlus-Tree-Views)
 
+## Command Syntax
+
 ```blitzbasic
-CountTreeViewNodes parent_node%  ; returns Int
+CountTreeViewNodes:Int32 parent_node:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 Counts the children a node has directly, without the nodes below them.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `parent_node` | Int | required |  |
+| `parent_node` | Int32 | required |  |
 
 **Returns:** The number of children.
 
-## Related commands
+## Related Commands
 
 * [AddTreeViewNode](AddTreeViewNode)
 * [CollapseTreeViewNode](CollapseTreeViewNode)

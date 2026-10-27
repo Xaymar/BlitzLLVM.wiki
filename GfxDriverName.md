@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Display](BlitzBasic-Display)
 
+## Command Syntax
+
 ```blitzbasic
-GfxDriverName driver%  ; returns String
+GfxDriverName:String driver:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The name of a graphics driver. Numbers go from 1 to [CountGfxDrivers](CountGfxDrivers).
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `driver` | Int | required | The driver number, starting at 1. |
-
-**Returns:** The name of the driver.
-
 **Differences and known gaps:**
 
 * The name is the one that the GPU reports to Vulkan, such as "NVIDIA GeForce RTX 4080 SUPER". A number that does not exist stops the program with an error message.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `driver` | Int32 | required | The driver number, starting at 1. |
+
+**Returns:** The name of the driver.
+
+## Related Commands
 
 * [DisplayName](DisplayName) 〔BlitzLLVM〕
 * [GfxDriver](GfxDriver) 〔BlitzLLVM〕

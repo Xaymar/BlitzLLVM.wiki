@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Menus](BlitzPlus-Menus)
 
+## Command Syntax
+
 ```blitzbasic
-MenuChecked menu%  ; returns Int
+MenuChecked:Int32 menu:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `menu` | Int | required | Handle of a menu item. |
+| `menu` | Int32 | required | Handle of a menu item. |
 
 **Returns:** 1 if it has a check mark, otherwise 0.
 
-## Related commands
+## Related Commands
 
 * [CheckMenu](CheckMenu)
 * [CreateMenu](CreateMenu)

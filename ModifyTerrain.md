@@ -6,27 +6,33 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Terrain](Blitz3D-Terrain)
 
+## Command Syntax
+
 ```blitzbasic
-ModifyTerrain terrain%, terrain_x%, terrain_z%, height#, realtime%=0
+ModifyTerrain terrain:Int32, terrain_x:Int32, terrain_z:Int32, height:Float32, realtime:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Sets the height of one grid point of the terrain. Heights are between 0 and 1 and are clamped to that range; the real height in the world is the height times the terrain's Y scale. Calls with a grid position outside the terrain do nothing.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `terrain` | Int | required | The terrain. |
-| `terrain_x` | Int | required |  |
-| `terrain_z` | Int | required |  |
-| `height` | Float | required | New height, 0 to 1. |
-| `realtime` | Int | `0` | True to apply the change immediately instead of at the next render. Defaults to False. |
-
 **Differences and known gaps:**
 
 * The realtime argument has no effect. Changes always show at the next RenderWorld.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `terrain` | Int32 | required | The terrain. |
+| `terrain_x` | Int32 | required |  |
+| `terrain_z` | Int32 | required |  |
+| `height` | Float32 | required | New height, 0 to 1. |
+| `realtime` | Int32 | `0` | True to apply the change immediately instead of at the next render. Defaults to False. |
+
+## Related Commands
 
 * [CreateTerrain](CreateTerrain)
 * [LoadTerrain](LoadTerrain)

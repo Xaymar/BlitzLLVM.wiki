@@ -6,9 +6,13 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Animation](Blitz3D-Animation)
 
+## Command Syntax
+
 ```blitzbasic
-AnimateMD2 md2%, mode%=1, speed#=1, first_frame%=0, last_frame%=9999, transition#=0
+AnimateMD2 md2:Int32, mode:Int32=1, speed:Float32=1, first_frame:Int32=0, last_frame:Int32=9999, transition:Float32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
@@ -16,20 +20,22 @@ Plays frames of an MD2 model. The model moves on while [UpdateWorld](UpdateWorld
 
 A transition above 0 blends from the pose the model is in now to the first frame over that many frames instead of snapping to it, so switching from idle to walk looks smooth.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `md2` | Int | required | The MD2 entity. |
-| `mode` | Int | `1` | 0 to 3. Defaults to 1. |
-| `speed` | Float | `1` | Playback speed, negative for backwards. Defaults to 1. |
-| `first_frame` | Int | `0` | First frame of the clip. Defaults to 0. |
-| `last_frame` | Int | `9999` | Last frame of the clip. Defaults to the last frame of the model. |
-| `transition` | Float | `0` | Frames of blending into the first frame. Defaults to 0. |
-
 **Differences and known gaps:**
 
 * The official help gives 1 as the default first frame; frames are counted from 0 and the default is 0, in the engine as well as here.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `md2` | Int32 | required | The MD2 entity. |
+| `mode` | Int32 | `1` | 0 to 3. Defaults to 1. |
+| `speed` | Float32 | `1` | Playback speed, negative for backwards. Defaults to 1. |
+| `first_frame` | Int32 | `0` | First frame of the clip. Defaults to 0. |
+| `last_frame` | Int32 | `9999` | Last frame of the clip. Defaults to the last frame of the model. |
+| `transition` | Float32 | `0` | Frames of blending into the first frame. Defaults to 0. |
+
+## Related Commands
 
 * [Animate](Animate)
 * [LoadMD2](LoadMD2)

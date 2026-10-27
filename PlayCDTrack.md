@@ -6,13 +6,32 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Audio](BlitzBasic-Audio)
 
+## Command Syntax
+
 ```blitzbasic
-PlayCDTrack track%, mode%=1  ; returns Int
+PlayCDTrack:Int32 track:Int32, mode:Int32=1
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 Plays a track of an audio CD in the original. There is no CD playback here.
+
+**Differences and known gaps:**
+
+* Always returns 0 and plays nothing. Use [PlayMusic](PlayMusic) with ripped tracks instead.
+
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `track` | Int32 | required | The track number, counted from 1. |
+| `mode` | Int32 | `1` | 1 plays the track once (the default), 2 repeats it and 3 plays on to the end of the disc. |
+
+**Returns:** The channel of the track, or 0 if it could not be played.
+
+## Examples
 
 ```blitzbasic
 Local ch = PlayCDTrack(2, 1)
@@ -20,18 +39,7 @@ If ch = 0 Then Print "No CD audio available" Else Print "Playing track 2"
 WaitKey
 ```
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `track` | Int | required | The track number, counted from 1. |
-| `mode` | Int | `1` | 1 plays the track once (the default), 2 repeats it and 3 plays on to the end of the disc. |
-
-**Returns:** The channel of the track, or 0 if it could not be played.
-
-**Differences and known gaps:**
-
-* Always returns 0 and plays nothing. Use [PlayMusic](PlayMusic) with ripped tracks instead.
-
-## Related commands
+## Related Commands
 
 * [LoopSound](LoopSound)
 * [PauseChannel](PauseChannel)

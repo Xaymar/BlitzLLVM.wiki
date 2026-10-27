@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Animation](Blitz3D-Animation)
 
+## Command Syntax
+
 ```blitzbasic
-Animating entity%  ; returns Int
+Animating:Int32 entity:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `entity` | Int | required | The entity. |
+| `entity` | Int32 | required | The entity. |
 
 **Returns:** True while the entity is playing an animation, and False when it is stopped, has finished a one-shot animation or has no animation at all.
 
-## Related commands
+## Related Commands
 
 * [Animate](Animate)
 * [AnimateMD2](AnimateMD2)

@@ -6,23 +6,29 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Entities](Blitz3D-Entities)
 
+## Command Syntax
+
 ```blitzbasic
-GetMatElement entity%, row%, column%  ; returns Float
+GetMatElement:Float32 entity:Int32, row:Int32, column:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Reads one number from the world transformation of the entity. Row and column count from 0. Columns 0 to 2 hold the axes of the entity with its scale, so (0, 0), (0, 1) and (0, 2) are the X axis; row 3 holds the position. It is mostly useful when you need the direction an entity faces without doing the angle math.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `entity` | Int | required | Entity handle. |
-| `row` | Int | required | Row of the matrix, 0 to 3. |
-| `column` | Int | required | Column of the matrix, 0 to 2. |
+| `entity` | Int32 | required | Entity handle. |
+| `row` | Int32 | required | Row of the matrix, 0 to 3. |
+| `column` | Int32 | required | Column of the matrix, 0 to 2. |
 
 **Returns:** The value of the matrix element.
 
-## Related commands
+## Related Commands
 
 * [FreeEntity](FreeEntity)
 * [GetChild](GetChild)

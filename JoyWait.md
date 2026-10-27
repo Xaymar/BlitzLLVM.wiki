@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Joystick](BlitzBasic-Joystick)
 
+## Command Syntax
+
 ```blitzbasic
-JoyWait port%=0  ; returns Int
+JoyWait:Int32 port:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz2D, Blitz3D
 
 Stops the program until a joystick button is pressed and returns its number. A program that has to keep drawing should poll [GetJoy](GetJoy) or [JoyHit](JoyHit) instead.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `port` | Int | `0` | The joystick to wait for, counted from 0. Defaults to 0. |
-
-**Returns:** The number of the button that was pressed.
-
 **Differences and known gaps:**
 
 * If no joystick is connected the function returns 0 right away instead of waiting forever.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `port` | Int32 | `0` | The joystick to wait for, counted from 0. Defaults to 0. |
+
+**Returns:** The number of the button that was pressed.
+
+## Related Commands
 
 * [JoyDown](JoyDown)
 * [JoyHat](JoyHat)

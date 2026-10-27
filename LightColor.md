@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Lights](Blitz3D-Lights)
 
+## Command Syntax
+
 ```blitzbasic
-LightColor light%, red#, green#, blue#
+LightColor light:Int32, red:Float32, green:Float32, blue:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Sets the color of the light. 255, 255, 255 is full white light, 0, 0, 0 adds nothing. The original accepts values from -255 to 255 where negative values darken what the light touches, which lets you fake shadows.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `light` | Int | required | Light handle. |
-| `red` | Float | required | Red part of the light. |
-| `green` | Float | required | Green part of the light. |
-| `blue` | Float | required | Blue part of the light. |
+| `light` | Int32 | required | Light handle. |
+| `red` | Float32 | required | Red part of the light. |
+| `green` | Float32 | required | Green part of the light. |
+| `blue` | Float32 | required | Blue part of the light. |
 
-## Related commands
+## Related Commands
 
 * [CreateLight](CreateLight)
 * [LightConeAngles](LightConeAngles)

@@ -6,27 +6,33 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Buffers and Pixels](BlitzBasic-Buffers-and-Pixels)
 
+## Command Syntax
+
 ```blitzbasic
-ReadPixelFast x%, y%, buffer%=0  ; returns Int
+ReadPixelFast:Int32 x:Int32, y:Int32, buffer:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 Returns the color of a pixel of a locked buffer in the same form as [ReadPixel](ReadPixel). The buffer has to be locked with [LockBuffer](LockBuffer).
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `x` | Int | required | Horizontal position of the pixel. |
-| `y` | Int | required | Vertical position of the pixel. |
-| `buffer` | Int | `0` | The locked buffer to read from. Defaults to the current buffer. |
-
-**Returns:** The color of the pixel, or 0 if the position is outside of the buffer.
-
 **Differences and known gaps:**
 
 * A buffer that is not locked stops the program with an error message. In the original a position outside of the buffer reads other memory.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `x` | Int32 | required | Horizontal position of the pixel. |
+| `y` | Int32 | required | Vertical position of the pixel. |
+| `buffer` | Int32 | `0` | The locked buffer to read from. Defaults to the current buffer. |
+
+**Returns:** The color of the pixel, or 0 if the position is outside of the buffer.
+
+## Related Commands
 
 * [CopyPixel](CopyPixel)
 * [CopyPixelFast](CopyPixelFast)

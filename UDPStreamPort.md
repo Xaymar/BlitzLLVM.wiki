@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Network](BlitzBasic-Network)
 
+## Command Syntax
+
 ```blitzbasic
-UDPStreamPort udp_stream%  ; returns Int
+UDPStreamPort:Int32 udp_stream:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `udp_stream` | Int | required | The stream. |
+| `udp_stream` | Int32 | required | The stream. |
 
 **Returns:** The port the stream receives on.
 
-## Related commands
+## Related Commands
 
 * [AcceptTCPStream](AcceptTCPStream)
 * [CloseUDPStream](CloseUDPStream)

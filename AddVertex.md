@@ -6,32 +6,38 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Surfaces](Blitz3D-Surfaces)
 
+## Command Syntax
+
 ```blitzbasic
-AddVertex surface%, x#, y#, z#, u#=0, v#=0, w#=1  ; returns Int
+AddVertex:Int32 surface:Int32, x:Float32, y:Float32, z:Float32, u:Float32=0, v:Float32=0, w:Float32=1
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Adds a point to a surface and returns its index, which counts from 0 and is what [AddTriangle](AddTriangle) wants. `x`, `y` and `z` are its position in the space of the mesh. `u` and `v` say which point of a texture lands on the vertex: 0, 0 is the top left of the texture and 1, 1 the bottom right, and values past 1 repeat the texture. The vertex starts with a white color and no normal, so call [UpdateNormals](UpdateNormals) once the triangles exist, or lights will not shade the mesh.
 Triangles that meet at a corner can share one vertex, which saves memory, but they then also share its normal, so edges look smooth. Add a vertex for each triangle to get a hard edge, like the corner of a cube.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `surface` | Int | required | Surface handle. |
-| `x` | Float | required | X position of the vertex. |
-| `y` | Float | required | Y position of the vertex. |
-| `z` | Float | required | Z position of the vertex. |
-| `u` | Float | `0` | Horizontal texture coordinate. Defaults to 0. |
-| `v` | Float | `0` | Vertical texture coordinate. Defaults to 0. |
-| `w` | Float | `1` | Third texture coordinate, unused. Defaults to 1. |
-
-**Returns:** The index of the new vertex, starting at 0.
-
 **Differences and known gaps:**
 
 * `w` is ignored.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `surface` | Int32 | required | Surface handle. |
+| `x` | Float32 | required | X position of the vertex. |
+| `y` | Float32 | required | Y position of the vertex. |
+| `z` | Float32 | required | Z position of the vertex. |
+| `u` | Float32 | `0` | Horizontal texture coordinate. Defaults to 0. |
+| `v` | Float32 | `0` | Vertical texture coordinate. Defaults to 0. |
+| `w` | Float32 | `1` | Third texture coordinate, unused. Defaults to 1. |
+
+**Returns:** The index of the new vertex, starting at 0.
+
+## Related Commands
 
 * [AddTriangle](AddTriangle)
 * [TriangleVertex](TriangleVertex)

@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Text Areas](BlitzPlus-Text-Areas)
 
+## Command Syntax
+
 ```blitzbasic
-TextAreaLineLen textarea%, line%  ; returns Int
+TextAreaLineLen:Int32 textarea:Int32, line:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `textarea` | Int | required | Handle of a text area. |
-| `line` | Int | required | Number of the line, starting at 0. |
+| `textarea` | Int32 | required | Handle of a text area. |
+| `line` | Int32 | required | Number of the line, starting at 0. |
 
 **Returns:** How many characters are in that line.
 
-## Related commands
+## Related Commands
 
 * [AddTextAreaText](AddTextAreaText)
 * [TextAreaChar](TextAreaChar)

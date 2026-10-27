@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Animation](Blitz3D-Animation)
 
+## Command Syntax
+
 ```blitzbasic
-MD2AnimTime md2%  ; returns Float
+MD2AnimTime:Float32 md2:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `md2` | Int | required | The MD2 entity. |
+| `md2` | Int32 | required | The MD2 entity. |
 
 **Returns:** The exact frame that the MD2 model is at. Between frames 3 and 4 the value lies between 3 and 4.
 
-## Related commands
+## Related Commands
 
 * [AddAnimSeq](AddAnimSeq)
 * [AnimateMD2](AnimateMD2)

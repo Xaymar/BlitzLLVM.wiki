@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Animation](Blitz3D-Animation)
 
+## Command Syntax
+
 ```blitzbasic
-MD2AnimLength md2%  ; returns Int
+MD2AnimLength:Int32 md2:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `md2` | Int | required | The MD2 entity. |
+| `md2` | Int32 | required | The MD2 entity. |
 
 **Returns:** The number of frames that the MD2 file contains in total.
 
-## Related commands
+## Related Commands
 
 * [AddAnimSeq](AddAnimSeq)
 * [AnimateMD2](AnimateMD2)

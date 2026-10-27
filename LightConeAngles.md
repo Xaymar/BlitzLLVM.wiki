@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Lights](Blitz3D-Lights)
 
+## Command Syntax
+
 ```blitzbasic
-LightConeAngles light%, inner_angle#, outer_angle#
+LightConeAngles light:Int32, inner_angle:Float32, outer_angle:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Sets the inner and outer angle of a spot light in degrees. Inside the inner angle the light is at full strength and it fades out up to the outer angle. The defaults are 0 and 90.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `light` | Int | required | Light handle. |
-| `inner_angle` | Float | required | Angle of the fully lit center of the cone. |
-| `outer_angle` | Float | required | Angle where the light has faded out. |
+| `light` | Int32 | required | Light handle. |
+| `inner_angle` | Float32 | required | Angle of the fully lit center of the cone. |
+| `outer_angle` | Float32 | required | Angle where the light has faded out. |
 
-## Related commands
+## Related Commands
 
 * [CreateLight](CreateLight)
 * [LightColor](LightColor)

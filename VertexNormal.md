@@ -6,23 +6,29 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Surfaces](Blitz3D-Surfaces)
 
+## Command Syntax
+
 ```blitzbasic
-VertexNormal surface%, index%, nx#, ny#, nz#
+VertexNormal surface:Int32, index:Int32, nx:Float32, ny:Float32, nz:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Sets the normal of a vertex: the direction it faces, which decides how light hits it. The normal should have a length of 1. Set it yourself for hard control over shading, for example to make a flat quad look rounded. [UpdateNormals](UpdateNormals) overwrites all normals of a mesh.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `surface` | Int | required | Surface handle. |
-| `index` | Int | required | Index of the vertex, from 0. |
-| `nx` | Float | required | X part of the normal. |
-| `ny` | Float | required | Y part of the normal. |
-| `nz` | Float | required | Z part of the normal. |
+| `surface` | Int32 | required | Surface handle. |
+| `index` | Int32 | required | Index of the vertex, from 0. |
+| `nx` | Float32 | required | X part of the normal. |
+| `ny` | Float32 | required | Y part of the normal. |
+| `nz` | Float32 | required | Z part of the normal. |
 
-## Related commands
+## Related Commands
 
 * [VertexAlpha](VertexAlpha)
 * [VertexBlue](VertexBlue)

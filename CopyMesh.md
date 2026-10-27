@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-CopyMesh mesh%, parent%=0  ; returns Int
+CopyMesh:Int32 mesh:Int32, parent:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Makes an independent copy of a mesh with its own vertices and triangles. This differs from [CopyEntity](CopyEntity), whose copies share the mesh: after a `CopyMesh` you can reshape, paint or flip the copy without touching the original. The copy is made at the origin even if the source was moved.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `mesh` | Int | required | Mesh handle to copy. |
-| `parent` | Int | `0` | Entity the copy follows, or 0 for none. Defaults to 0. |
+| `mesh` | Int32 | required | Mesh handle to copy. |
+| `parent` | Int32 | `0` | Entity the copy follows, or 0 for none. Defaults to 0. |
 
 **Returns:** The handle of the copy.
 
-## Related commands
+## Related Commands
 
 * [AddMesh](AddMesh)
 * [CreateMesh](CreateMesh)

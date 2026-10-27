@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [System](BlitzPlus-System)
 
+## Command Syntax
+
 ```blitzbasic
-FontName font%  ; returns String
+FontName:String font:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `font` | Int | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
+| `font` | Int32 | required | A font handle from `LoadFont` or [RequestFont](RequestFont). |
 
 **Returns:** The name the font was loaded with.
 
-## Related commands
+## Related Commands
 
 * [FontAscent](FontAscent)
 * [FontDescent](FontDescent)

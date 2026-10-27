@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Joystick](BlitzBasic-Joystick)
 
+## Command Syntax
+
 ```blitzbasic
-JoyU port%=0  ; returns Float
+JoyU:Float32 port:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The first extra axis of the joystick, from -1 to 1. On a gamepad this is usually a second stick or a trigger. The axes are numbered in the order of DirectInput: [JoyX](JoyX), [JoyY](JoyY), [JoyZ](JoyZ), JoyU, [JoyV](JoyV), then pitch, yaw and roll. Which physical control is which axis depends on the device.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `port` | Int | `0` | The joystick to ask, counted from 0. Defaults to 0. |
+| `port` | Int32 | `0` | The joystick to ask, counted from 0. Defaults to 0. |
 
 **Returns:** The axis position from -1 to 1, -1 if the joystick has no such axis, or 0 if there is no joystick.
 
-## Related commands
+## Related Commands
 
 * [JoyDown](JoyDown)
 * [JoyHat](JoyHat)

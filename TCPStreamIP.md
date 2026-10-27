@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Network](BlitzBasic-Network)
 
+## Command Syntax
+
 ```blitzbasic
-TCPStreamIP tcp_stream%  ; returns Int
+TCPStreamIP:Int32 tcp_stream:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `tcp_stream` | Int | required | The stream. |
+| `tcp_stream` | Int32 | required | The stream. |
 
 **Returns:** The address on the other end of a TCP stream, as a number for [DottedIP](DottedIP).
 
-## Related commands
+## Related Commands
 
 * [AcceptTCPStream](AcceptTCPStream)
 * [CloseTCPStream](CloseTCPStream)

@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Gadgets](BlitzPlus-Gadgets)
 
+## Command Syntax
+
 ```blitzbasic
-GadgetHeight gadget%  ; returns Int
+GadgetHeight:Int32 gadget:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `gadget` | Int | required | Handle of the gadget. |
+| `gadget` | Int32 | required | Handle of the gadget. |
 
 **Returns:** The height of the whole gadget including its frame. For the height of the inside use [ClientHeight](ClientHeight).
 
-## Related commands
+## Related Commands
 
 * [ActivateGadget](ActivateGadget)
 * [GadgetFont](GadgetFont)

@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Entities](Blitz3D-Entities)
 
+## Command Syntax
+
 ```blitzbasic
-EntityZ entity%, global%=0  ; returns Float
+EntityZ:Float32 entity:Int32, global:Int32=0
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `entity` | Int | required | Entity handle. |
-| `global` | Int | `0` | 1 for the world position. Defaults to 0. |
+| `entity` | Int32 | required | Entity handle. |
+| `global` | Int32 | `0` | 1 for the world position. Defaults to 0. |
 
 **Returns:** Z position of the entity, relative to its parent or with `global` set to 1 in the world.
 
-## Related commands
+## Related Commands
 
 * [EntityAlpha](EntityAlpha)
 * [EntityAutoFade](EntityAutoFade)

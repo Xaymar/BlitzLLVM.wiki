@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzPlus](BlitzPlus) · [Tree Views](BlitzPlus-Tree-Views)
 
+## Command Syntax
+
 ```blitzbasic
-SelectedTreeViewNode treeview%  ; returns Int
+SelectedTreeViewNode:Int32 treeview:Int32
 ```
+
+## Description
 
 **Works in:** BlitzPlus
 
 _Not documented yet._
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `treeview` | Int | required | Handle of a tree view. |
+| `treeview` | Int32 | required | Handle of a tree view. |
 
 **Returns:** The handle of the selected node, or 0 if none is selected.
 
-## Related commands
+## Related Commands
 
 * [AddTreeViewNode](AddTreeViewNode)
 * [CollapseTreeViewNode](CollapseTreeViewNode)

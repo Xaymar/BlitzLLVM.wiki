@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Brushes](Blitz3D-Brushes)
 
+## Command Syntax
+
 ```blitzbasic
-GetSurfaceBrush surface%  ; returns Int
+GetSurfaceBrush:Int32 surface:Int32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Makes a new brush that has the look that was painted on a mesh surface. Free it with [FreeBrush](FreeBrush) afterwards.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `surface` | Int | required | The surface. |
-
-**Returns:** A brush handle.
-
 **Differences and known gaps:**
 
 * A surface that was never painted gives a plain white brush.
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `surface` | Int32 | required | The surface. |
+
+**Returns:** A brush handle.
+
+## Related Commands
 
 * [BrushAlpha](BrushAlpha)
 * [BrushBlend](BrushBlend)

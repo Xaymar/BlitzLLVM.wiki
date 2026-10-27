@@ -6,22 +6,28 @@
 
 [Command Index](Command-Index) · [Blitz3D](Blitz3D) · [Meshes](Blitz3D-Meshes)
 
+## Command Syntax
+
 ```blitzbasic
-PositionMesh mesh%, x#, y#, z#
+PositionMesh mesh:Int32, x:Float32, y:Float32, z:Float32
 ```
+
+## Description
 
 **Works in:** Blitz3D
 
 Moves every vertex of a mesh by an offset, permanently. Unlike [PositionEntity](PositionEntity) it changes the mesh itself: all copies made with [CopyEntity](CopyEntity) move with it, and the origin of the mesh is no longer its center. Use it to move the pivot point of a model before parenting it.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `mesh` | Int | required | Mesh handle. |
-| `x` | Float | required | Offset along X. |
-| `y` | Float | required | Offset along Y. |
-| `z` | Float | required | Offset along Z. |
+| `mesh` | Int32 | required | Mesh handle. |
+| `x` | Float32 | required | Offset along X. |
+| `y` | Float32 | required | Offset along Y. |
+| `z` | Float32 | required | Offset along Z. |
 
-## Related commands
+## Related Commands
 
 * [AddMesh](AddMesh)
 * [CopyMesh](CopyMesh)

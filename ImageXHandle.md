@@ -6,21 +6,27 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Images](BlitzBasic-Images)
 
+## Command Syntax
+
 ```blitzbasic
-ImageXHandle image%  ; returns Int
+ImageXHandle:Int32 image:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The horizontal position of the handle of an image, counted from its left edge.
 
+## Parameters
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
-| `image` | Int | required | The image. |
+| `image` | Int32 | required | The image. |
 
 **Returns:** The x position of the handle.
 
-## Related commands
+## Related Commands
 
 * [AutoMidHandle](AutoMidHandle)
 * [ImageBuffer](ImageBuffer)

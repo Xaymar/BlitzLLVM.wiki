@@ -6,25 +6,31 @@
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Display](BlitzBasic-Display)
 
+## Command Syntax
+
 ```blitzbasic
-GammaGreen green%  ; returns Float
+GammaGreen:Float32 green:Int32
 ```
+
+## Description
 
 **Works in:** Blitz2D, BlitzPlus, Blitz3D
 
 The output value of the green gamma table for an input value, as set by [SetGamma](SetGamma). By default every value gives itself.
 
-| Parameter | Type | Default | Description |
-|---|---|---|---|
-| `green` | Int | required | The input value, 0 to 255. |
-
-**Returns:** The output value for the input.
-
 **Differences and known gaps:**
 
 * The tables change what the window shows and never the gamma of the display, see [SetGamma](SetGamma).
 
-## Related commands
+## Parameters
+
+| Parameter | Type | Default | Description |
+|---|---|---|---|
+| `green` | Int32 | required | The input value, 0 to 255. |
+
+**Returns:** The output value for the input.
+
+## Related Commands
 
 * [GammaBlue](GammaBlue)
 * [GammaRed](GammaRed)
