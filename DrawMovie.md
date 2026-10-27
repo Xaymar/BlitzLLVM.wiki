@@ -54,9 +54,12 @@ CloseMovie m
 ## Related Commands
 
 * [CloseMovie](CloseMovie)
-* [MovieHeight](MovieHeight)
-* [MoviePlaying](MoviePlaying)
-* [MovieWidth](MovieWidth)
+* [GetMovieTexture](GetMovieTexture) 〔BlitzLLVM〕
+* [LoopMovie](LoopMovie) 〔BlitzLLVM〕
 * [OpenMovie](OpenMovie)
+* [PauseMovie](PauseMovie) 〔BlitzLLVM〕
+* [PlayMovie](PlayMovie) 〔BlitzLLVM〕
+* [SeekMovie](SeekMovie) 〔BlitzLLVM〕
+* [StopMovie](StopMovie) 〔BlitzLLVM〕
 
 [Command Index](Command-Index) · [BlitzBasic](BlitzBasic) · [Movies](BlitzBasic-Movies)

@@ -330,6 +330,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [GetKey](GetKey)
 * [GetMatElement](GetMatElement)
 * [GetMouse](GetMouse)
+* [GetMovieTexture](GetMovieTexture) 〔BlitzLLVM〕
 * [GetParent](GetParent)
 * [GetSamplerAddressModeU](GetSamplerAddressModeU) 〔BlitzLLVM〕
 * [GetSamplerAddressModeV](GetSamplerAddressModeV) 〔BlitzLLVM〕
@@ -467,6 +468,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [Log](Log)
 * [Log10](Log10)
 * [Long](Long) 〔BlitzLLVM〕
+* [LoopMovie](LoopMovie) 〔BlitzLLVM〕
 * [LoopSound](LoopSound)
 * [Lower](Lower)
 * [LSet](LSet)
@@ -507,7 +509,10 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [MoveEntity](MoveEntity)
 * [MoveMouse](MoveMouse)
 * [MovieHeight](MovieHeight)
+* [MovieLength](MovieLength) 〔BlitzLLVM〕
 * [MoviePlaying](MoviePlaying)
+* [MoviePosition](MoviePosition) 〔BlitzLLVM〕
+* [MovieVolume](MovieVolume) 〔BlitzLLVM〕
 * [MovieWidth](MovieWidth)
 
 ## N
@@ -536,6 +541,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [PaintMesh](PaintMesh)
 * [PaintSurface](PaintSurface)
 * [PauseChannel](PauseChannel)
+* [PauseMovie](PauseMovie) 〔BlitzLLVM〕
 * [PauseTimer](PauseTimer)
 * [PeekByte](PeekByte)
 * [PeekEvent](PeekEvent)
@@ -553,6 +559,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [PickedY](PickedY)
 * [PickedZ](PickedZ)
 * [PlayCDTrack](PlayCDTrack)
+* [PlayMovie](PlayMovie) 〔BlitzLLVM〕
 * [PlayMusic](PlayMusic)
 * [PlaySound](PlaySound)
 * [Plot](Plot)
@@ -647,6 +654,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [ScanLine](ScanLine)
 * [SeedRnd](SeedRnd)
 * [SeekFile](SeekFile)
+* [SeekMovie](SeekMovie) 〔BlitzLLVM〕
 * [SelectedGadgetItem](SelectedGadgetItem)
 * [SelectedTreeViewNode](SelectedTreeViewNode)
 * [SelectGadgetItem](SelectGadgetItem)
@@ -707,6 +715,7 @@ Every command from A to Z. See [Home](Home) to browse by dialect and category.
 * [Stats3D](Stats3D)
 * [Stop](Stop)
 * [StopChannel](StopChannel)
+* [StopMovie](StopMovie) 〔BlitzLLVM〕
 * [StopNetGame](StopNetGame)
 * [String](String)
 * [StringHeight](StringHeight)
