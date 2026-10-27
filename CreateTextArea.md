@@ -27,6 +27,19 @@ Until e = $803
 
 ![CreateTextArea](media/textareas/createtextarea.gif)
 
+The bar along the bottom of a text area that does not wrap:
+
+```blitzbasic
+Graphics 320, 240, 32, 2
+win  = CreateWindow("Notes", 10, 10, 300, 120, Desktop(), 3)
+area = CreateTextArea(10, 10, 270, 60, win)
+SetTextAreaText area, "A line that is much too long to fit in this text area," + Chr$(10) + "and a short one."
+Repeat
+Until WaitEvent() = $803
+```
+
+![A text area with a bar](media/textareas/createtextarea_bar.png)
+
 | Parameter | Type | Default | Description |
 |---|---|---|---|
 | `x` | Int | required | Horizontal position inside the group. |
@@ -40,7 +53,7 @@ Until e = $803
 
 **Differences and known gaps:**
 
-* Without wrapping, long lines can only be scrolled sideways with the keyboard and the mouse wheel. There is no horizontal scroll bar yet.
+* Without wrapping, a bar along the bottom appears once a line does not fit. Besides the bar, the cursor keys scroll sideways, and so does the mouse wheel while Shift is held.
 * It is not a rich text control: it holds colors and bold or italic for ranges of text, but no pictures, links or paragraph styles.
 
 ## Related commands
